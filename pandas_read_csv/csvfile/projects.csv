@@ -1,0 +1,121 @@
+project_id,project_name,emp_id,dept_id,role,hours_allocated,status
+P201,API Modernization,1015,D1,Coordinator,20,Completed
+P202,Mobile App Revamp,1018,D12,Developer,35,Active
+P203,Automated Testing,1055,D1,Developer,10,Completed
+P204,Mobile App Revamp,1065,D10,Developer,30,Completed
+P205,Billing Engine,1084,D12,Architect,25,Completed
+P206,CRM Integration,1076,D5,Developer,40,Completed
+P207,Billing Engine,1055,D6,Analyst,15,Completed
+P208,Chatbot Assistant,1044,D2,Developer,25,Active
+P209,Data Warehouse,1045,D10,Analyst,40,Active
+P210,Billing Engine,1059,D9,Developer,25,Active
+P211,Inventory Tracker,1038,D11,Architect,40,On Hold
+P212,Automated Testing,1025,D19,Developer,10,Completed
+P213,Chatbot Assistant,1038,D2,Lead,40,Active
+P214,Security Audit,1036,D8,Coordinator,40,On Hold
+P215,AI Analytics,1048,D6,Lead,35,On Hold
+P216,Billing Engine,1083,D2,Architect,35,Completed
+P217,Inventory Tracker,1032,D3,QA Engineer,25,On Hold
+P218,Compliance Dashboard,1082,D12,Architect,15,On Hold
+P219,DevOps Pipeline,1008,D4,Developer,40,On Hold
+P220,Security Audit,1035,D2,Lead,30,On Hold
+P221,Mobile App Revamp,1084,D8,QA Engineer,35,Planned
+P222,AI Analytics,1034,D3,Lead,35,On Hold
+P223,Billing Engine,1075,D7,Architect,25,On Hold
+P224,Mobile App Revamp,1018,D19,QA Engineer,10,Active
+P225,DevOps Pipeline,1015,D3,Coordinator,15,Planned
+P226,Automated Testing,1009,D7,QA Engineer,30,Planned
+P227,Inventory Tracker,1033,D9,Developer,35,Active
+P228,API Modernization,1069,D5,Coordinator,20,Active
+P229,Payment Gateway,1056,D3,QA Engineer,10,On Hold
+P230,Inventory Tracker,1023,D9,Developer,40,On Hold
+P231,DevOps Pipeline,1082,D9,Architect,15,Completed
+P232,Data Warehouse,1021,D9,Architect,10,On Hold
+P233,CRM Integration,1003,D2,Analyst,40,On Hold
+P234,Mobile App Revamp,1008,D4,Architect,10,Active
+P235,Billing Engine,1063,D2,Architect,40,Completed
+P236,AI Analytics,1085,D15,Architect,15,On Hold
+P237,Inventory Tracker,1078,D7,Lead,30,Completed
+P238,Billing Engine,1040,D7,Coordinator,35,On Hold
+P239,CRM Integration,1067,D8,Developer,15,Completed
+P240,Customer Portal,1044,D1,Architect,30,Completed
+P241,Automated Testing,1029,D1,Developer,35,Active
+P242,Mobile App Revamp,1009,D1,Analyst,10,Completed
+P243,Payment Gateway,1063,D4,Architect,15,Planned
+P244,Mobile App Revamp,1061,D7,Lead,10,Active
+P245,API Modernization,1056,D6,QA Engineer,25,Planned
+P246,DevOps Pipeline,1007,D11,Coordinator,35,Active
+P247,Cloud Migration,1052,D12,Analyst,40,Active
+P248,Mobile App Revamp,1025,D13,Architect,25,Completed
+P249,Security Audit,1024,D5,QA Engineer,15,Active
+P250,CRM Integration,1071,D2,Developer,35,Active
+P251,Customer Portal,1031,D3,QA Engineer,25,Planned
+P252,Mobile App Revamp,1052,D1,Lead,25,Active
+P253,Security Audit,1034,D8,Analyst,25,Planned
+P254,AI Analytics,1025,D5,Lead,10,Active
+P255,Billing Engine,1041,D1,Developer,30,Planned
+P256,Inventory Tracker,1068,D3,Developer,30,Active
+P257,DevOps Pipeline,1024,D2,Architect,10,Completed
+P258,Security Audit,1016,D10,Lead,30,Active
+P259,Automated Testing,1011,D7,Coordinator,30,On Hold
+P260,Compliance Dashboard,1034,D13,Coordinator,35,On Hold
+P261,Mobile App Revamp,1034,D7,Lead,35,On Hold
+P262,CRM Integration,1041,D2,Developer,25,Active
+P263,Customer Portal,1069,D4,Architect,20,Completed
+P264,Compliance Dashboard,1045,D2,Lead,20,On Hold
+P265,AI Analytics,1057,D9,Coordinator,20,Active
+P266,API Modernization,1071,D5,Coordinator,10,Completed
+P267,Payment Gateway,1015,D2,Coordinator,30,Completed
+P268,Payment Gateway,1037,D10,Lead,35,On Hold
+P269,Mobile App Revamp,1082,D5,Architect,25,On Hold
+P270,Compliance Dashboard,1007,D2,Coordinator,25,On Hold
+P271,Cloud Migration,1001,D6,Lead,35,On Hold
+P272,AI Analytics,1057,D19,Coordinator,25,Active
+P273,Customer Portal,1010,D12,Lead,30,Active
+P274,DevOps Pipeline,1048,D10,Architect,15,Planned
+P275,AI Analytics,1006,D5,Analyst,40,Active
+P276,Compliance Dashboard,1046,D4,Coordinator,15,Active
+P277,Data Warehouse,1072,D7,Architect,35,Completed
+P278,Compliance Dashboard,1031,D3,Lead,25,Active
+P279,AI Analytics,1043,D7,Coordinator,40,Completed
+P280,Payment Gateway,1021,D12,Developer,25,Active
+P281,DevOps Pipeline,1061,D4,Lead,40,Planned
+P282,Data Warehouse,1040,D4,Lead,10,Completed
+P283,Security Audit,1043,D5,Developer,40,On Hold
+P284,Data Warehouse,1083,D19,QA Engineer,35,On Hold
+P285,Cloud Migration,1015,D5,Lead,30,On Hold
+P286,Cloud Migration,1102,D10,QA Engineer,20,On Hold
+P287,Security Audit,1110,D9,Developer,25,Completed
+P288,Payment Gateway,1101,D12,QA Engineer,10,Completed
+P289,Data Warehouse,1107,D2,Coordinator,20,On Hold
+P290,API Modernization,1114,D2,Coordinator,20,On Hold
+P291,API Modernization,1107,D6,QA Engineer,35,On Hold
+P292,Inventory Tracker,1103,D4,QA Engineer,35,Planned
+P293,API Modernization,1112,D3,Architect,30,On Hold
+P294,Security Audit,1109,D17,Developer,20,On Hold
+P295,Mobile App Revamp,1107,D16,Architect,30,On Hold
+P296,CRM Integration,1108,D8,Coordinator,15,Planned
+P297,Chatbot Assistant,1115,D16,Coordinator,15,Active
+P298,Payment Gateway,1109,D11,Coordinator,30,On Hold
+P299,Customer Portal,1114,D16,Lead,35,On Hold
+P300,Mobile App Revamp,1113,D4,Lead,10,Active
+P301,Mobile App Revamp,1108,D10,Developer,25,Planned
+P302,Compliance Dashboard,1111,D10,Lead,35,Planned
+P303,CRM Integration,1107,D4,Lead,35,Active
+P304,Compliance Dashboard,1113,D17,Developer,40,Planned
+P305,Mobile App Revamp,1103,D16,Coordinator,30,Planned
+P306,Cloud Migration,,D9,Lead,40,Active
+P307,CRM Integration,1018,,QA Engineer,35,On Hold
+P308,Chatbot Assistant,,D8,Architect,40,Planned
+P309,DevOps Pipeline,1071,,QA Engineer,15,Planned
+P310,CRM Integration,,D5,Lead,40,On Hold
+P311,Chatbot Assistant,1100,,Architect,25,Completed
+P312,Payment Gateway,,D8,Developer,35,On Hold
+P313,Mobile App Revamp,1035,,Analyst,20,Active
+P314,AI Analytics,,D3,Lead,25,Completed
+P315,Billing Engine,1028,,Developer,25,Planned
+P316,Data Warehouse,,D9,QA Engineer,25,Active
+P317,Mobile App Revamp,1054,,QA Engineer,40,Active
+P318,DevOps Pipeline,,D10,QA Engineer,25,Active
+P319,Data Warehouse,1039,,QA Engineer,40,Planned
+P320,Inventory Tracker,,D12,Coordinator,30,Completed

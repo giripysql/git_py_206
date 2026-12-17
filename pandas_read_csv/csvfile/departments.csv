@@ -1,0 +1,16 @@
+dept_id,dept_name,city,budget
+D1,Engineering,Hyderabad,850000
+D2,Marketing,Bengaluru,420000
+D3,Finance,Mumbai,510000
+D4,Data Science,Bengaluru,680000
+D5,Product Management,Pune,490000
+D6,Sales,Delhi,600000
+D7,Customer Support,Chennai,310000
+D8,Operations,Visakhapatnam,450000
+D9,Quality Assurance,Hyderabad,380000
+D10,DevOps,Pune,530000
+D11,Design,Mumbai,290000
+D12,Security,Bengaluru,620000
+D16,Human Resources,Kolkata,250000
+D17,Legal,Delhi,340000
+D18,Research,Chennai,710000
